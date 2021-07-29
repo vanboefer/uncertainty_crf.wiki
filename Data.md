@@ -1,7 +1,7 @@
 # Data
 The data used to train and evaluate the CRF model can be downloaded from [here](https://1drv.ms/u/s!AvPkt_QxBozXk7BiazucDqZkVxLo6g?e=IisuM6) in a form of pickled pandas DataFrame's. You can download either the split sets (```train.pkl``` 137MB, ```test.pkl``` 17MB, ```dev.pkl``` 17MB) or the full dataset (```szeged_fixed.pkl``` 172MB).
 
-Each row in the df contains a token, its features (see the ['Features' wiki page]()), its sentence ID, and its label. The labels refer to different types of semantic uncertainty (Szarvas et al. 2012) -
+Each row in the df contains a token, its features (see the ['Features' wiki page](https://github.com/vanboefer/uncertainty_crf/wiki/features)), its sentence ID, and its label. The labels refer to different types of semantic uncertainty (Szarvas et al. 2012) -
 
 - **E**pistemic: the proposition is possible, but its truth-value cannot be decided at the moment. Example: *She **may** be already asleep.*
 - **I**nvestigation: the proposition is in the process of having its truth-value determined. Example: *She **examined** the role of NF-kappaB in protein activation.*
